@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de contatos</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="aline"> 
+        <form id="formulario">
+            <input type="text" id="nome" placeholder="Seu Nome:" required>
+            <input type="tel" id="telefone" placeholder="Seu Telefone:" required>
+            
+            <button type="submit" style="text-transform: uppercase;">Cadastrar</button>
+        
+        </form>
+
+    </div>
+    <div class="aline-tabela">
+    <table class="tabela" border="1">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Telefone</th>
+            </tr>
+        </thead>
+        <tbody id="tabela-contatos" style="text-transform: uppercase;">
+
+        </tbody>
+    </table>
+
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
